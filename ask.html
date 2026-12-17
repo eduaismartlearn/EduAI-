@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduAI - Ask</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0A1931;color:white;padding:16px;padding-bottom:95px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px}
+.logo span{background:#FFC107;color:#0A1931;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-size:18px}
+.icons{display:flex;gap:12px;align-items:center}
+.icons div{background:#13294B;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.profile{background:#FFC107!important;color:black;font-weight:bold}
+h1{font-size:32px;margin-top:18px}
+.sub{color:#8A9AB0;font-size:14px;margin-top:5px}
+.askCard{background:#13294B;padding:16px;border-radius:16px;margin:10px 0;display:flex;gap:12px;align-items:center;cursor:pointer}
+.askCard .icon{width:46px;height:46px;background:#FFC107;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;color:black;flex-shrink:0}
+.askCard small{color:#8A9AB0}
+.askBox{background:#13294B;padding:16px;border-radius:16px;margin-top:14px}
+.askBox small{color:#8A9AB0}
+input{width:100%;padding:13px;border-radius:10px;border:none;margin-top:10px;font-size:14px}
+.bigBtn{width:100%;background:#FFC107;border:none;padding:13px;border-radius:10px;font-weight:bold;margin-top:10px;font-size:15px}
+.answer{background:#FFC107;color:black;padding:15px;border-radius:14px;margin-top:12px;line-height:1.6;display:none}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#0A1931;display:flex;justify-content:space-around;padding:10px 5px 12px;border-top:1px solid #1E3355}
+.nav div{text-align:center;font-size:11px;color:#8A9AB0}
+.nav .active{color:white}
+.center{background:#FFC107;color:black;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;margin-top:-22px;border:4px solid #0A1931}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="logo"><span>🎓</span>EduAI</div><div class="icons"><div>🔍</div><div>🔔</div><div class="profile">J</div></div></div>
+
+<h1>Hello, Jenkwe</h1>
+<p class="sub">What would you like to learn or solve today?</p>
+
+<div class="askCard" onclick="askAI('Solve 3x + 5 = 2x + 17 step by step')"><div class="icon">∑</div><div><b>Solve a maths problem</b><br><small>Solve step by step</small></div></div>
+<div class="askCard" onclick="askAI('Explain photosynthesis with Nigerian example')"><div class="icon">🔬</div><div><b>Explain a science topic</b><br><small>Photosynthesis with Nigerian example</small></div></div>
+<div class="askCard" onclick="askAI('Help me with WAEC essay: Technology has done more harm than good')"><div class="icon">📝</div><div><b>Help with an essay</b><br><small>WAEC argumentative essay</small></div></div>
+<div class="askCard" onclick="askAI('What are latest JAMB and WAEC updates?')"><div class="icon">🌍</div><div><b>Latest exam updates</b><br><small>JAMB / WAEC / NECO</small></div></div>
+<div class="askCard" onclick="askAI('Explain in Pidgin: What is democracy?')"><div class="icon">🗣️</div><div><b>Explain in Pidgin</b><br><small>Explain in Pidgin, Igbo, Yoruba or Hausa</small></div></div>
+
+<div class="askBox">
+<b>Ask EduAI anything...</b><br>
+<small>Try: "Explain photosynthesis" or "Solve 2x + 5 = 15"</small>
+<input id="qInput" placeholder="Type your question here...">
+<button class="bigBtn" onclick="askCustom()">Ask →</button>
+<div id="aiAnswer" class="answer"></div>
+</div>
+
+<div class="nav">
+<div>🏠<br>Home</div>
+<div>📖<br>Notes</div>
+<div class="active"><div class="center">✦</div>Ask</div>
+<div>🎮<br>Play</div>
+<div>👤<br>Profile</div>
+</div>
+
+<script>
+function askAI(q){
+  let box = document.getElementById('aiAnswer');
+  box.style.display = 'block';
+  box.innerHTML = "<b>You asked:</b> "+q+"<br><br><b>EduAI Answer:</b><br>I go explain am for you small small for Pidgin + English.<br><br>• Step 1: Understand wetin dem ask<br>• Step 2: Write wetin you know<br>• Step 3: Solve am step by step<br><br>Example: If na Maths, we go do am one by one. If na Science, we go use Nigerian example like market, farm, football.<br><br>Keep asking, you go pass JAMB! 🔥";
+  box.scrollIntoView();
+}
+function askCustom(){
+  let q = document.getElementById('qInput').value;
+  if(!q) return alert("Type question first");
+  askAI(q);
+}
+</script>
+</body>
+</html>
