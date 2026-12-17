@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduAI</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#0A1931;color:white;padding:16px;padding-bottom:95px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px}
+.logo span{background:#FFC107;color:#0A1931;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:10px;font-size:18px}
+.icons{display:flex;gap:12px;align-items:center}
+.icons div{background:#13294B;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.profile{background:#FFC107!important;color:black;font-weight:bold}
+.hello{color:#FFC107;margin-top:18px;font-size:14px}
+h1{font-size:32px;line-height:1.15;margin-top:4px}
+h1 span{color:#FFC107}
+.search{background:white;color:#666;padding:13px 15px;border-radius:30px;margin:16px 0;display:flex;justify-content:space-between;align-items:center}
+.search b{background:#FFC107;color:black;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.label{font-size:11px;letter-spacing:1.5px;color:#8A9AB0;font-weight:bold;margin:18px 0 4px}
+.sub{color:#8A9AB0;font-size:13px;margin-bottom:12px}
+.cards{display:flex;gap:10px}
+.card{flex:1;background:#FFC107;color:black;padding:14px;border-radius:16px}
+.card small{background:#0A1931;color:white;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:bold}
+.card h3{margin:12px 0 6px;font-size:18px}
+.card p{font-size:12px;line-height:1.4}
+.card button{width:100%;background:#0A1931;color:white;border:none;padding:9px;border-radius:20px;margin-top:12px;font-weight:bold;font-size:13px}
+.stats{display:flex;gap:10px;margin:14px 0}
+.stat{flex:1;background:#13294B;padding:13px;border-radius:14px;display:flex;align-items:center;gap:10px}
+.stat b{font-size:14px}
+.stat small{color:#8A9AB0}
+.continue{background:#13294B;padding:15px;border-radius:16px;margin-top:6px}
+.continue .row{display:flex;justify-content:space-between;align-items:center}
+.play{width:42px;height:42px;background:#FFC107;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:black}
+.progress{height:6px;background:#0A1931;border-radius:10px;margin-top:12px;overflow:hidden}
+.progress div{width:0%;height:100%;background:#FFC107}
+.reminder{background:#13294B;padding:15px;border-radius:16px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.exam{background:#13294B;padding:15px;border-radius:16px;margin-top:12px}
+.exam button{width:100%;background:#FFC107;border:none;padding:12px;border-radius:12px;font-weight:bold;margin-top:12px}
+.yellow{background:#FFC107;color:black;padding:16px;border-radius:18px;margin-top:12px}
+.yellow button{width:100%;background:#0A1931;color:white;border:none;padding:12px;border-radius:12px;font-weight:bold;margin-top:12px}
+.darkcard{background:#13294B;padding:16px;border-radius:18px;margin-top:12px}
+.darkcard button{width:100%;background:#FFC107;border:none;padding:10px;border-radius:10px;font-weight:bold;margin-right:6px;margin-top:10px}
+.darkcard .flex{display:flex;gap:8px}
+.darkcard .flex button:last-child{background:#2A3A55;color:white}
+.darkcard .grey{width:100%;background:#2A3A55;color:white;border:none;padding:10px;border-radius:10px;margin-top:8px}
+.quicklabel{font-size:11px;letter-spacing:1.5px;color:#8A9AB0;font-weight:bold;margin:20px 0 4px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:10px}
+.item{background:#13294B;padding:14px 8px;border-radius:14px;text-align:center;font-size:12px;line-height:1.3}
+.item span{font-size:20px;display:block;margin-bottom:6px}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#0A1931;display:flex;justify-content:space-around;padding:10px 5px 12px;border-top:1px solid #1E3355}
+.nav div{text-align:center;font-size:11px;color:#8A9AB0}
+.nav .active{color:white}
+.nav .center{background:#FFC107;color:black;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;margin-top:-22px;border:4px solid #0A1931}
+</style>
+</head>
+<body>
+
+<div class="top">
+<div class="logo"><span>🎓</span>EduAI</div>
+<div class="icons"><div>🔍</div><div>🔔</div><div class="profile">J</div></div>
+</div>
+
+<p class="hello">Hello Jenkwe 👋</p>
+<h1>I'm here to help and<br><span>support you.</span></h1>
+
+<div class="search"><span>🔍 &nbsp; Ask me anything — JAMB...</span><b>↗</b></div>
+
+<div class="label">TRUSTED EXAM PREP</div>
+<div class="sub">Built around the syllabus you're examined on</div>
+
+<div class="cards">
+<div class="card"><small>● JAMB ALIGNED</small><h3>JAMB / UTME</h3><p>Aligned with JAMB Syllabus<br>CBT Mock • Past Questions • Syllabus Topics</p><button>Start JAMB Prep</button></div>
+<div class="card"><small>● WAEC ALIGNED</small><h3>WAEC / NECO</h3><p>Aligned with WAEC & NECO Syllabus<br>Past Questions • Theory • Objectives</p><button>Start WAEC Prep</button></div>
+</div>
+
+<div class="stats">
+<div class="stat">🔥<div><b>2 day streak</b><br><small>Keep going!</small></div></div>
+<div class="stat">⭐<div><b>80 pts</b><br><small>Total points</small></div></div>
+</div>
+
+<div class="label">CONTINUE LEARNING</div>
+<div class="sub">Pick up where you stopped &nbsp; <span style="float:right;color:white">My progress ›</span></div>
+
+<div class="continue">
+<div class="row"><div><b>Start your first lesson</b><br><small style="color:#8A9AB0">Open the notes library and pick a subject</small></div><div class="play">▶</div></div>
+<div style="display:flex;justify-content:space-between;margin-top:12px;font-size:12px;color:#8A9AB0"><span>0%</span><span>0%</span></div>
+<div class="progress"><div></div></div>
+</div>
+
+<div class="reminder">
+<div><b>Daily study reminder • 5pm</b><br><small style="color:#8A9AB0">Answer one question every day to keep your streak</small></div>
+<div style="font-size:22px">›</div>
+</div>
+
+<div class="exam">
+<b>My Exam Plan</b><br><small style="color:#8A9AB0">Your countdown, timetable and link in one</small><br><br>
+<small>JAMB: 2 days left &nbsp; WAEC: 1 day left</small>
+<button>Open My Exam Plan</button>
+</div>
+
+<div class="yellow">
+<small style="background:#0A1931;color:white;padding:4px 8px;border-radius:20px;font-size:10px">✦ EXAMINER MODE</small>
+<h2 style="margin:10px 0 6px">Naija Examiner Mode</h2>
+<p style="font-size:13px">Mark like real WAEC examiner. Learn in Pidgin + your language.</p>
+<button>Try Examiner Mode ›</button>
+</div>
+
+<div class="yellow">
+<h2>My Personal AI Teacher</h2>
+<p style="font-size:13px;margin-top:5px">E sabi you, e sabi where you dey fail.</p>
+<button>Talk To My Teacher ›</button>
+</div>
+
+<div class="darkcard">
+<small style="background:#FFC107;color:black;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:bold">👥 STUDY GROUPS</small>
+<h2 style="margin:10px 0 6px">My Study Groups</h2>
+<p style="font-size:13px;color:#8A9AB0">Study with your friends, no be alone.</p>
+<div class="flex"><button>+ Create Group</button><button>⇄ Join Group</button></div>
+<button class="grey">My Groups ›</button>
+</div>
+
+<div class="quicklabel">QUICK ACTIONS</div>
+<div class="sub">Everything you need to study</div>
+<div class="grid">
+<div class="item"><span>✒️</span>Examiner Mode</div>
+<div class="item"><span>💻</span>CBT Mock</div>
+<div class="item"><span>📄</span>Question Bank</div>
+<div class="item"><span>✍️</span>Practice</div>
+<div class="item"><span>📝</span>Essay Marker</div>
+<div class="item"><span>⚡</span>Daily Challenge</div>
+<div class="item"><span>🧠</span>AI Quiz</div>
+<div class="item"><span>🃏</span>Flashcards</div>
+<div class="item"><span>📚</span>
